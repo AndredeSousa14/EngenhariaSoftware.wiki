@@ -1,15 +1,15 @@
 ### LISTA DE SPRINTS
-[Sprint1](#Sprint-1)
+[Sprint1](#Sprint1)
 
-[Sprint2](#Sprint-2)
+[Sprint2](#Sprint2)
 
-[Sprint3](#Sprint-3)
+[Sprint3](#Sprint3)
 
-# Sprint 1
+# Sprint1
 Aqui cenas
 
-# Sprint 2
+# Sprint2
 Outras coisas
 
-# Sprint 3
+# Sprint3
 Ainda mais coisas
