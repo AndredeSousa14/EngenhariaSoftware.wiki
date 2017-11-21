@@ -57,7 +57,7 @@
 
 
 # Sprint4
-|Datas:   |    7/11   |   9/11  |
+|Datas:   |    7/11   |   21/11  |
 | :-------------: | :-------------: | :-----: |
 
 |Tarefa         | Elementos | Concluída|
@@ -67,6 +67,5 @@
 |Estrutura base - Rodapé| Rui Santos, Tiago Ferreira |---- |
 
 ***
-**Faltas:**
-Sérgio Gomes - 7/11
+
 ***
