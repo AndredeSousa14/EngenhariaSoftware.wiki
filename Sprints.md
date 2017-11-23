@@ -63,9 +63,9 @@
 |Tarefa         | Elementos | Concluída|
 | :-------------: | :-------------: | :-----: |
 |Criação controladores Base de Dados-HTML| Luís Reis|----|
-|Estrutura base - Cabeçalho| Sérgio Gomes, Vítor Ferreira|----|
-|Estrutura base - Rodapé| Rui Santos, Tiago Ferreira |---- |
-|Atualização da Wiki| André Sousa |----|
+|Estrutura base - Cabeçalho| Sérgio Gomes, Vítor Ferreira| Sim |
+|Estrutura base - Rodapé| Rui Santos, Tiago Ferreira | Sim |
+|Atualização da Wiki| André Sousa | Sim |
 
 ***
 
