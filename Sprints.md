@@ -7,6 +7,8 @@
 
 [Sprint4](#sprint4)
 
+[Sprint5](#sprint5)
+
 # Sprint1
 
 |Datas:   |     28/9   |   10/10  |
@@ -62,11 +64,31 @@
 
 |Tarefa         | Elementos | Concluída|
 | :-------------: | :-------------: | :-----: |
-|Criação controladores Base de Dados-HTML| Luís Reis|----|
+|Criação controladores Base de Dados-HTML| Luís Reis| Sim |
 |Estrutura base - Cabeçalho| Sérgio Gomes, Vítor Ferreira| Sim |
 |Estrutura base - Rodapé| Rui Santos, Tiago Ferreira | Sim |
 |Atualização da Wiki| André Sousa | Sim |
 
 ***
+**Faltas:** 7/11 - Sérgio Gomes
 
+***
+
+
+# Sprint5 
+|Datas:   |     23/11   |   28/11  |
+| :-------------: | :-------------: | :-----: |
+
+|Tarefa         | Elementos | Concluída|
+| :-------------: | :-------------: | :-----: |
+|Integração Cabeçalho-Rodapé|André Sousa, Tiago Ferreira, Sérgio Gomes | Sim |
+|Implementação da Página Login|André Sousa, Luís Reis | Não |
+|Implementação da Página de Registo| Rui Santos, Tiago Ferreira | Não |
+|Implementação da Página de Contacto| Sérgio Gomes, Vítor Ferreira | Não|
+
+***
+**Faltas:** 23/11 - Luís Reis (justificada internamente), Rui Santos (justificada internamente), Vítor Ferreira || 28/11 - Vítor Ferreira
+
+
+**Nota:** Devido às faltas na primeira aula, as tarefas de implementação foram atrasadas
 ***
