@@ -9,6 +9,12 @@
 
 [Sprint5](#sprint5)
 
+[Sprint6](#sprint6)
+
+[Sprint7](#sprint7)
+
+[Sprint8](#sprint8)
+
 # Sprint1
 
 |Datas:   |     28/9   |   10/10  |
@@ -90,5 +96,58 @@
 **Faltas:** 23/11 - Luís Reis (justificada internamente), Rui Santos (justificada internamente), Vítor Ferreira || 28/11 - Vítor Ferreira
 
 
-**Nota:** Devido às faltas na primeira aula, as tarefas de implementação foram atrasadas
+**Nota:** Devido às faltas na primeira aula, as tarefas de implementação foram atrasadas.
+***
+
+# Sprint6 
+|Datas:   |     30/11   |   5/12  |
+| :-------------: | :-------------: | :-----: |
+
+|Tarefa         | Elementos | Concluída|
+| :-------------: | :-------------: | :-----: |
+|Página Login |André, Luís | Sim |
+|Página de Registo| Rui, Tiago | Sim |
+|Página de Contacto| Sérgio, Vítor | Sim |
+|Integração HTML no PHP | Luís | Não |
+|Página Listagem de Produto | Rui | Não |
+|Página Inicial | André | Não | 
+|Página de Pesquisa | Tiago | Não |
+|Página de Produto | Sérgio, Vítor | Não |
+
+***
+**Faltas:** 5/12 - André
+
+**Nota:** Devido à extensão da sprint anterior, as tarefas desta sprint prolongam-se para a sprint seguinte.
+***
+
+# Sprint7
+|Datas:   |     7/12   |   11/12  |
+| :-------------: | :-------------: | :-----: |
+
+|Tarefa         | Elementos | Concluída|
+| :-------------: | :-------------: | :-----: |
+|Página Inicial|André | Sim |
+|Página de Produto| Sérgio, Vítor | Não |
+|Página de Pesquisa| Tiago | Sim |
+|Página de Listagem de Produtos | Rui | Sim |
+|Integração HTML no PHP | Luís | Não |
+
+***
+**Nota:** Devido à utilização da linguagem Javascript na página de produto, com as quais os elementos do grupo não estão familiarizados, houve a necessidade de lhes extender o tempo de realização das tarefas e de alocar mais membros.
+***
+
+
+# Sprint8
+|Datas:   |     14/12   |   4/1  |
+| :-------------: | :-------------: | :-----: |
+
+|Tarefa         | Elementos | Concluída|
+| :-------------: | :-------------: | :-----: |
+|Integração HTML no PHP | Luís | Não |
+|Página de Produto| André, Sérgio, Vítor | Não |
+|Página de perfil para produtos adquiridos| Rui | ---- |
+|Página de administrador| Tiago | ---- |
+
+***
+**Faltas:** 14/12 - Sérgio || 4/1 - Luís, Sérgio, Vítor
 ***
