@@ -145,8 +145,8 @@
 | :-------------: | :-------------: | :-----: |
 |Integração HTML no PHP | Luís | Não |
 |Página de Produto| André, Sérgio, Vítor | Não |
-|Página de perfil para produtos adquiridos| Rui | ---- |
-|Página de administrador| Tiago | ---- |
+|Página de perfil para produtos adquiridos| Rui | Não |
+|Página de administrador| Tiago | Sim |
 
 ***
 **Faltas:** 14/12 - Sérgio || 4/1 - Luís, Sérgio, Vítor
