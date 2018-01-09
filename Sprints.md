@@ -151,3 +151,18 @@
 ***
 **Faltas:** 14/12 - Sérgio || 4/1 - Luís, Sérgio, Vítor
 ***
+
+# Sprint9
+|Datas:   |     9/1   |     |
+| :-------------: | :-------------: | :-----: |
+
+|Tarefa         | Elementos | Concluída|
+| :-------------: | :-------------: | :-----: |
+|Integração HTML no PHP | Luís | ---- |
+|Página de Produto| André, Sérgio, Vítor | ---- |
+|Página de perfil para produtos adquiridos| Rui, Tiago | ---- |
+
+
+***
+**Faltas:** 9/1 Rui, Tiago, Vítor 
+***
