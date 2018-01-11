@@ -152,6 +152,8 @@
 
 ***
 **Faltas:** 14/12 - Sérgio || 4/1 - Luís, Sérgio, Vítor
+
+
 **Nota:** Devido às faltas e não havendo disponibilidade de alocar mais membros sem comprometer a execução global do projecto, houve a necessidade de estender a realização de tarefas. 
 **
 ***
