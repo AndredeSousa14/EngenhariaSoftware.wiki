@@ -155,7 +155,7 @@
 ***
 
 # Sprint9
-|Datas:   |     9/1   |     |
+|Datas:   |     9/1   |  11/1   |
 | :-------------: | :-------------: | :-----: |
 
 |Tarefa         | Elementos | Concluída|
@@ -166,5 +166,5 @@
 
 
 ***
-**Faltas:** 9/1 Rui, Tiago, Vítor 
+**Faltas:** 9/1 Rui, Tiago, Vítor || 11/1 Sérgio, Vítor
 ***
