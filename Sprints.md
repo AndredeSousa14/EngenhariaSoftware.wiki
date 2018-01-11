@@ -171,4 +171,6 @@
 
 ***
 **Faltas:** 9/1 Rui, Tiago, Vítor || 11/1 Sérgio, Vítor
+
+**Nota Final:** Nem todas as funcionalidades foram implementadas, contudo temos um projecto final completo e uma Help Desk funcional.
 ***
