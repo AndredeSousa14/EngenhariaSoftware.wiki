@@ -135,7 +135,7 @@
 |Integração HTML no PHP | Luís | Não |
 
 ***
-**Nota:** Devido à utilização da linguagem Javascript na página de produto, com as quais os elementos do grupo não estão familiarizados, houve a necessidade de lhes extender o tempo de realização das tarefas e de alocar mais membros.
+**Nota:** Devido à utilização da linguagem Javascript na página de produto, com as quais os elementos do grupo não estão familiarizados, houve a necessidade de lhes estender o tempo de realização das tarefas e de alocar mais membros.
 ***
 
 
@@ -152,6 +152,8 @@
 
 ***
 **Faltas:** 14/12 - Sérgio || 4/1 - Luís, Sérgio, Vítor
+**Nota:** Devido às faltas e não havendo disponibilidade de alocar mais membros sem comprometer a execução global do projecto, houve a necessidade de estender a realização de tarefas. 
+**
 ***
 
 # Sprint9
@@ -160,9 +162,9 @@
 
 |Tarefa         | Elementos | Concluída|
 | :-------------: | :-------------: | :-----: |
-|Integração HTML no PHP | Luís | ---- |
-|Página de Produto| André, Sérgio, Vítor | ---- |
-|Página de perfil para produtos adquiridos| Rui, Tiago | ---- |
+|Integração HTML no PHP | Luís | Sim |
+|Página de Produto| André, Sérgio, Vítor | Sim |
+|Página de perfil para produtos adquiridos| Rui, Tiago | Sim |
 
 
 ***
